@@ -1,0 +1,95 @@
+.modal{
+    margin-top: 15px;
+    position: absolute;
+    border: 1px solid #8575752f;
+    width: 323px;
+    height: 253px;
+    background-color:rgba(44, 47, 53, 1);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+.lvlLog{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.lvlLog button {
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+    color: white;
+}
+.lvlLog button:active{
+    transform: scale(.98);
+}
+
+.lvlUp{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.lvlUp button {
+    width: 250px;
+    height: 40px;
+    border-radius: 15px;
+    background-color: rgba(50, 54, 60, 1);
+    border: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lvlUp button:active{
+    transform: scale(.98);
+}
+
+h4{
+    color: rgba(254, 136, 28, 1);
+}
+
+.lvl_line{
+  border-right: 1px solid grey;
+  width: 50px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lvl_coin{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 10px;
+    width: 150px;
+    justify-content: space-between;
+    
+}
+
+.lvl_plus img {
+    margin-bottom:5px;
+}
+
+.lvl_minus img {
+    margin-bottom:5px;
+}
+
+.lvl_plus , .lvl_minus{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
